@@ -1,0 +1,8 @@
+@import "tailwindcss";
+.nav-link {
+  @apply p-3 text-gray-500 transition duration-300 hover:text-blue-950 relative text-sm text-center cursor-pointer
+md:after:absolute md:after:bottom-[-16px] md:after:left-0 md:after:h-[4px] 
+md:after:w-full md:after:bg-linear-to-tr md:after:from-cyan-400 md:after:to-green-500
+md:after:opacity-0 md:after:transition-opacity md:after:duration-300 md:hover:after:opacity-100;
+}
+

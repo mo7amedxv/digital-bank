@@ -1,0 +1,45 @@
+@font-face {
+  font-family: "Public Sans";
+  src: url("fonts/static/PublicSans-Light.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Public Sans";
+  src: url("fonts/static/PublicSans-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Public Sans";
+  src: url("fonts/static/PublicSans-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+}
+body {
+  font-family: "Public Sans";
+}
+.hero-mockups::after {
+  content: "";
+  position: absolute;
+  z-index: 20;
+  background-image: url("images/image-mockups.png");
+  background-repeat: no-repeat;
+  background-position: top right;
+  display: none;
+}
+
+@media (min-width: 1024px) {
+  .hero-mockups::after {
+    display: block;
+    width: 105%;
+    height: 150%;
+    transform: translateX(2.25rem) translateY(-6.25rem);
+  }
+}
+
+@media (min-width: 1024px) and (max-width: 1150px) {
+  .hero-mockups::after {
+    width: 115%;
+  }
+}
