@@ -339,8 +339,14 @@
   .resize {
     resize: both;
   }
+  .grid-cols-1 {
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+  }
   .grid-cols-\[repeat\(auto-fit\,minmax\(300px\,1fr\)\)\] {
     grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+  }
+  .grid-cols-\[repeat\(auto-fit\,minmax\(310px\,1fr\)\)\] {
+    grid-template-columns: repeat(auto-fit,minmax(310px,1fr));
   }
   .grid-cols-\[repeat\(auto-fit\,minmax\(320px\,1fr\)\)\] {
     grid-template-columns: repeat(auto-fit,minmax(320px,1fr));
@@ -688,6 +694,9 @@
     .md\:flex {
       display: flex;
     }
+    .md\:grid {
+      display: grid;
+    }
     .md\:hidden {
       display: none;
     }
@@ -706,6 +715,18 @@
     .md\:translate-y-0 {
       --tw-translate-y: 0px;
       translate: var(--tw-translate-x) var(--tw-translate-y);
+    }
+    .md\:grid-cols-2 {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .md\:grid-cols-\[repeat\(auto-fit\,minmax\(300px\,1fr\)\)\] {
+      grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+    }
+    .md\:grid-cols-\[repeat\(auto-fit\,minmax\(320px\,1fr\)\)\] {
+      grid-template-columns: repeat(auto-fit,minmax(320px,1fr));
+    }
+    .md\:grid-cols-\[repeat\(auto-fit\,minmax\(340px\,1fr\)\)\] {
+      grid-template-columns: repeat(auto-fit,minmax(340px,1fr));
     }
     .md\:flex-row {
       flex-direction: row;
@@ -763,6 +784,33 @@
     }
     .lg\:h-\[750px\] {
       height: 750px;
+    }
+    .lg\:grid-cols-4 {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+    .lg\:grid-cols-\[repeat\(1\,minmax\(300px\,1fr\)\)\] {
+      grid-template-columns: repeat(1,minmax(300px,1fr));
+    }
+    .lg\:grid-cols-\[repeat\(2\,minmax\(300px\,1fr\)\)\] {
+      grid-template-columns: repeat(2,minmax(300px,1fr));
+    }
+    .lg\:grid-cols-\[repeat\(auto-fit\,minmax\(200px\,1fr\)\)\] {
+      grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+    }
+    .lg\:grid-cols-\[repeat\(auto-fit\,minmax\(250px\,1fr\)\)\] {
+      grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    }
+    .lg\:grid-cols-\[repeat\(auto-fit\,minmax\(280px\,1fr\)\)\] {
+      grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+    }
+    .lg\:grid-cols-\[repeat\(auto-fit\,minmax\(300px\,1fr\)\)\] {
+      grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+    }
+    .lg\:grid-cols-\[repeat\(auto-fit\,minmax\(320px\,1fr\)\)\] {
+      grid-template-columns: repeat(auto-fit,minmax(320px,1fr));
+    }
+    .lg\:grid-cols-\[repeat\(auto-fit\,minmax\(3200px\,1fr\)\)\] {
+      grid-template-columns: repeat(auto-fit,minmax(3200px,1fr));
     }
     .lg\:bg-none {
       background-image: none;
